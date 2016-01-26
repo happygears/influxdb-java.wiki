@@ -9,4 +9,4 @@ InfluxDb 0.8 and 0.9 (and later). Libraries for 0.8 and 0.9 in the original proj
 are very different and completely incompatible but share the same name of the package
 and many classes so they can't be used simultaneously.
 
-The change has been made in the branch `0.8`.
+The change has been made in the branch `0.8.x`.
